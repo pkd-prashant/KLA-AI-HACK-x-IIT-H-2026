@@ -1,0 +1,11 @@
+# Local datasets and generated artifacts
+kla-ai-hack-x-iit-h-2026/
+klahack/
+*.csv
+*.pt
+*.pth
+
+# Notebook/runtime noise
+.ipynb_checkpoints/
+__pycache__/
+.DS_Store
